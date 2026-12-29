@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jaga Laut Nusantara | Marine and Coastal Conservation Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 17c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M12 2a7 7 0 0 0-7 7c0 2 1 3.5 2.5 4.5"/><path d="M12 2a7 7 0 0 1 7 7c0 2-1 3.5-2.5 4.5"/></svg>
+        </span>
+        <div class="brand-text">
+          <strong>Jaga Laut Nusantara</strong>
+          <span>Bali • Nusa Penida • Lombok • Raja Ampat</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#isu">Issues & Problems</a>
+        <a href="#tentang">About Us</a>
+        <a href="#program">Programs</a>
+        <a href="#cara-gabung">How to Join</a>
+        <a href="#testimoni">Impact & Stories</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-lime" onclick="openModal('donasi')">Support This Program →</button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Open Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION (Inspired by Split-Contrast Visual + Floating Cards) -->
+  <section class="hero">
+    <div class="hero-bg-split">
+      <div class="hero-bg-left"></div>
+      <div class="hero-bg-right">
+        <div class="split-healthy"></div>
+        <div class="split-threat"></div>
+        <div class="split-overlay"></div>
+      </div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="hero-grid">
+        <!-- Blocks A, B, C, D -->
+        <div class="hero-content">
+          <div class="pill-badge">
+            <span class="dot"></span> MARINE & COASTAL CONSERVATION COMMUNITY
+          </div>
+          <h1>
+            Coral Reef Restoration, <span class="text-teal">Ocean School</span>, and Coastal Waste Banks
+          </h1>
+          <p class="hero-subtitle">
+            Did you know that <strong>12,000+ coral seedlings</strong> have been planted together with fishermen and volunteers? Indonesia's ocean is a heritage worth protecting and you can be part of this movement. Every small action you take has a big impact on our ocean.
+          </p>
+
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg" onclick="openModal('donasi')">Support This Program →</button>
+            <a href="#cara-gabung" class="btn btn-glass btn-lg">Join as Volunteer</a>
+          </div>
+
+          <div class="hero-social-proof">
+            <div class="avatar-stack">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Volunteer 1">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Volunteer 2">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=100&q=80" alt="Volunteer 3">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Volunteer 4">
+            </div>
+            <p>Join <strong>1,500+ volunteers</strong> from 15 countries making a real difference.</p>
+          </div>
+        </div>
+
+        <!-- Floating Visual Cards (Right) -->
+        <div class="hero-visual-cards">
+          <div class="floating-card fc-1">
+            <img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=300&q=80" alt="Coral Reef Restoration">
+            <div>
+              <h4>Coral Restoration</h4>
+              <p>Planting coral seedlings with local fishermen in Nusa Penida & Raja Ampat.</p>
+            </div>
+          </div>
+
+          <div class="floating-card fc-2">
+            <img src="https://images.unsplash.com/photo-1621451537084-482c73073a0f?auto=format&fit=crop&w=300&q=80" alt="Coastal Waste Bank">
+            <div>
+              <h4>Coastal Waste Bank</h4>
+              <p>Turning plastic waste into economically valuable products for coastal women.</p>
+            </div>
+          </div>
+
+          <div class="floating-card fc-3">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=300&q=80" alt="Ocean School">
+            <div>
+              <h4>Ocean School</h4>
+              <p>Hands-on marine ecosystem education right on the shoreline for coastal students.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Metric Cards Below Hero -->
+      <div class="hero-metrics">
+        <div class="metric-card">
+          <span class="metric-number" data-target="12000">12,000+</span>
+          <span class="metric-label">Coral Reef Seedlings</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-number" data-target="1500">1,500+</span>
+          <span class="metric-label">Volunteers (15 Countries)</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-number" data-target="5000">5,000+</span>
+          <span class="metric-label">Ocean School Students</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-number" data-target="50">50+ Tons</span>
+          <span class="metric-label">Plastic Waste Managed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONE-LINER BANNER -->
+  <section class="oneliner-section">
+    <div class="container">
+      <blockquote class="oneliner-box">
+        "We help coastal communities and ocean lovers who are concerned about coral reef damage and plastic pollution, through community based conservation action, so they can see Indonesia's ocean stay alive and sustainable for future generations."
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- SECTION: PROBLEMS / ISSUES -->
+  <section id="isu" class="section-padding">
+    <div class="container">
+      <div class="split-layout">
+        <div class="split-sticky">
+          <span class="eyebrow">REAL CHALLENGES ON THE COAST</span>
+          <h2>Our ocean is facing real pressure and we all feel the impact.</h2>
+          <p class="lead-text">
+            We understand how it feels to care about the ocean but not know where to start or to feel like your voice is too small to make a difference.
+          </p>
+          <div class="empathy-callout">
+            <p>
+              <strong>Marine conservation should not be done in isolation.</strong> Coastal communities must be at the forefront, not spectators and everyone can help protect the ocean without feeling alone.
+            </p>
+          </div>
+          <div class="issue-image-frame">
+            <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=format&fit=crop&w=800&q=80" alt="Plastic pollution on the coast">
+            <span class="img-caption">Plastic pollution & coral bleaching threaten the livelihoods of coastal residents.</span>
+          </div>
+        </div>
+
+        <div class="issue-cards-list">
+          <div class="issue-item">
+            <div class="issue-icon">🪸</div>
+            <div>
+              <h3>Damaged coral reefs</h3>
+              <p>12,000+ seedlings have been planted, but many coral reef areas still urgently need restoration.</p>
+            </div>
+          </div>
+
+          <div class="issue-item">
+            <div class="issue-icon">♻️</div>
+            <div>
+              <h3>Plastic waste flooding the coast</h3>
+              <p>50+ tons have been sorted together with the community, but single-use plastic flows continue to threaten marine life.</p>
+            </div>
+          </div>
+
+          <div class="issue-item">
+            <div class="issue-icon">⛵</div>
+            <div>
+              <h3>Coastal communities are economically vulnerable</h3>
+              <p>Fishermen and coastal residents have unstable incomes, while they are the first guardians of the ocean on the front line.</p>
+            </div>
+          </div>
+
+          <div class="issue-item">
+            <div class="issue-icon">📚</div>
+            <div>
+              <h3>Younger generation losing connection with the ocean</h3>
+              <p>Many coastal students have never learned directly about the ecosystem right in front of them.</p>
+            </div>
+          </div>
+
+          <div class="issue-item">
+            <div class="issue-icon">🤝</div>
+            <div>
+              <h3>Conservation programs run in isolation</h3>
+              <p>Many good initiatives exist, but they are not connected and do not meaningfully involve local communities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: GUIDE / ORGANIZATION & 3 PROGRAM PILLARS (Inspired by 3 Tall Overlay Cards) -->
+  <section id="tentang" class="section-padding bg-sand">
+    <div class="container">
+      <div class="guide-header-grid">
+        <div>
+          <span class="eyebrow">WHO WE ARE • SINCE 2018</span>
+          <h2>We were once in the same position.</h2>
+        </div>
+        <div>
+          <p>
+            In 2018, a group of divers, marine researchers, and coastal residents gathered in Sanur, Bali. We witnessed firsthand the coral reef damage and plastic pollution in Nusa Penida. We believe conservation cannot be done only by scientists or large NGOs it must grow <strong>from and with local communities</strong> across 8 coastal villages and 30 schools.
+          </p>
+        </div>
+      </div>
+
+      <!-- 3 Main Programs with Vertical Visual Cards -->
+      <div id="program" class="pillars-grid">
+        <article class="pillar-card">
+          <img src="https://i.pinimg.com/736x/73/3e/5d/733e5dbc44ce35e2e0dcbe92534f6127.jpg" alt="Coral Reef Restoration">
+          <div class="pillar-overlay">
+            <span class="pillar-badge">🪸 Ecosystem Restoration</span>
+            <h3>Coral Reef Restoration</h3>
+            <p>Planting & monitoring 12,000+ coral seedlings in Nusa Penida and Raja Ampat together with local fishermen groups.</p>
+          </div>
+        </article>
+
+        <article class="pillar-card">
+          <img src="https://i.pinimg.com/736x/a8/bf/34/a8bf344755e3c5198da83dfc9e33ffea.jpg" alt="Coastal Ocean School">
+          <div class="pillar-overlay">
+            <span class="pillar-badge">📚 Educating the Next Generation</span>
+            <h3>Coastal Ocean School</h3>
+            <p>Reaching 5,000+ students in 30 coastal schools so the younger generation knows, loves, and protects their ocean.</p>
+          </div>
+        </article>
+
+        <article class="pillar-card">
+          <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=700&q=80" alt="Coastal Waste Bank">
+          <div class="pillar-overlay">
+            <span class="pillar-badge">♻️ Circular Economy</span>
+            <h3>Coastal Waste Bank</h3>
+            <p>Mobilizing 120+ women in 8 coastal villages to sort 50+ tons of plastic waste into marketable products.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Trust Bar & Awards -->
+      <div class="trust-bar">
+        <span class="trust-title">TRUSTED & FEATURED BY</span>
+        <div class="trust-logos">
+          <div class="trust-badge">🏆 Best Conservation Initiative Ministry of Marine Affairs and Fisheries (2022)</div>
+          <div class="trust-badge">🤝 Coral Triangle Initiative (CTI) Indonesia</div>
+          <div class="trust-badge">🎓 Udayana University & Coral Reef Alliance</div>
+          <div class="trust-badge">📰 Kompas • Tempo • NatGeo Indonesia • Mongabay</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: NEGATIVE VS POSITIVE IMPACT -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-center-head">
+        <span class="eyebrow">CHOOSING THE FUTURE OF OUR OCEAN</span>
+        <h2>What happens if we stay silent vs move together?</h2>
+      </div>
+
+      <div class="comparison-grid">
+        <!-- If Left Alone -->
+        <div class="comp-card comp-negative">
+          <div class="comp-img-header">
+            <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=800&q=80" alt="Impact if left alone">
+            <span class="comp-tag tag-warn">IF LEFT ALONE</span>
+          </div>
+          <div class="comp-body">
+            <h3>Coastal communities will keep losing...</h3>
+            <ul>
+              <li><strong>Losing coral reefs</strong> that are the lifeblood of fishermen and the appeal of marine tourism.</li>
+              <li><strong>Continuing to struggle with plastic waste</strong> flooding the coast and damaging the ecosystem.</li>
+              <li><strong>Losing the younger generation</strong> who grow up without a connection to the ocean as future guardians.</li>
+              <li><strong>Feeling alone</strong> in protecting the ocean without adequate network and resource support.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- If We Tackle It Together -->
+        <div class="comp-card comp-positive">
+          <div class="comp-img-header">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80" alt="Positive impact together">
+            <span class="comp-tag tag-good">IF WE TACKLE IT TOGETHER</span>
+          </div>
+          <div class="comp-body">
+            <h3>Together, we create a living ocean...</h3>
+            <ul>
+              <li><strong>Restoring coral reefs</strong>  12,000+ seedlings have been planted and continue to grow with fishermen.</li>
+              <li><strong>Managing plastic waste</strong>  50+ tons managed, creating additional income for coastal women.</li>
+              <li><strong>Educating 5,000+ students</strong>  a younger coastal generation now proud to protect their ocean.</li>
+              <li><strong>Building a shared movement</strong>  1,500+ volunteers from 15 countries and 8 coastal villages strengthening each other.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: PLAN / 3 STEPS + TRANSITION CTA (Inspired by Bottom Grid + Lime Card) -->
+  <section id="cara-gabung" class="section-padding bg-sand">
+    <div class="container">
+      <div class="plan-header">
+        <div>
+          <span class="eyebrow">HOW TO ACCESS & TAKE PART</span>
+          <h2>Three simple steps to start taking part no experience, no pressure.</h2>
+        </div>
+        <button class="btn btn-primary" onclick="openModal('relawan')">Start Registering Now →</button>
+      </div>
+
+      <!-- 3 Steps -->
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Choose Your Path</h3>
+          <p>Want to be a <strong>volunteer</strong>, <strong>donor</strong>, <strong>school partner</strong>, or <strong>collaboration partner</strong>? Every path is open all you need is good intention.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>Register Online (2 Minutes)</h3>
+          <p>Fill in a short form just basic information and your interest (coral restoration, education, or waste bank). Free, no commitment.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>We Contact You</h3>
+          <p>Our team reaches out via WhatsApp within 1×24 hours. A short interview for volunteers; transparent reports directly for donors.</p>
+        </div>
+      </div>
+
+      <!-- No-Risk Guarantee -->
+      <div class="guarantee-strip">
+        <div>🔒 <strong>Transparent Donations:</strong> Fund usage reports are sent regularly to donors.</div>
+        <div>🛡️ <strong>Safe Volunteering:</strong> Every field activity is accompanied by expert teams & insurance.</div>
+        <div>🌿 <strong>No Pressure:</strong> You are free to stop at any time, no questions asked.</div>
+      </div>
+
+      <!-- Transition CTA (3 Free Resources + Lime Highlight Card) -->
+      <div class="transition-grid">
+        <div class="resource-cards">
+          <div class="res-card">
+            <img src="https://images.unsplash.com/photo-1551244072-5d12893278ab?auto=format&fit=crop&w=500&q=80" alt="Annual Report">
+            <div class="res-body">
+              <span class="res-tag">TRANSPARENCY</span>
+              <h4>2024 Annual Report</h4>
+              <p>See program audits, fund allocation, and our impact achievements openly.</p>
+              <button class="link-btn" onclick="openModal('laporan')">Download Annual Report →</button>
+            </div>
+          </div>
+
+          <div class="res-card">
+            <img src="https://images.unsplash.com/photo-1484291470158-b8f8d608850d?auto=format&fit=crop&w=500&q=80" alt="Ocean Guide">
+            <div class="res-body">
+              <span class="res-tag">FREE GUIDE</span>
+              <h4>5 Easy Ways to Contribute</h4>
+              <p>Practical steps to protect the ocean from home without needing to be a diver.</p>
+              <button class="link-btn" onclick="openModal('panduan')">Read the Guide →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Webinar Action Card (Lime Highlight Card like the Reference) -->
+        <div class="lime-highlight-card">
+          <span class="lime-pill">🎧 FREE EVERY MONTH</span>
+          <h3>Not ready to join yet? Get to know us better.</h3>
+          <p>Join our <strong>Monthly Webinar "Our Ocean"</strong> a relaxed discussion directly with Nusa Penida fishermen, field volunteers, and our conservation team.</p>
+          <form class="inline-form" onsubmit="handleQuickRegister(event)">
+            <input type="email" placeholder="Enter your email..." required>
+            <button type="submit" class="btn btn-dark">Register for Webinar →</button>
+          </form>
+          <small class="form-note">Free, no commitment. The Zoom link is sent automatically to your email.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: PROOF & TESTIMONIALS FROM COASTAL COMMUNITIES -->
+  <section id="testimoni" class="section-padding">
+    <div class="container">
+      <div class="section-center-head">
+        <span class="eyebrow">VOICES FROM THE FRONT LINE</span>
+        <h2>Real change felt by coastal residents</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-profile">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=80" alt="Pak Wayan">
+            <div>
+              <strong>Pak Wayan</strong>
+              <span>Fisherman • Nusa Penida</span>
+            </div>
+          </div>
+          <blockquote>
+            "I used to think that once coral reefs were damaged, that was it there was nothing we could do. Now I help plant and protect them. My child also learns at the Ocean School. As a result, this ocean feels like our future."
+          </blockquote>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-profile">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80" alt="Bu Made">
+            <div>
+              <strong>Bu Made</strong>
+              <span>Coastal Waste Bank Member • Nusa Penida</span>
+            </div>
+          </div>
+          <blockquote>
+            "We used to just burn plastic waste or throw it into the sea. Now we can turn it into bags and wallets. As a result, there is extra income and the ocean is cleaner too."
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER CTA & CONTACT -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Closing CTA Banner -->
+      <div class="footer-cta-banner">
+        <div>
+          <h2>Be part of Indonesia's ocean guardians today.</h2>
+          <p>One-time or monthly recurring donation. Transparent reports sent directly to your email.</p>
+        </div>
+        <div class="footer-cta-buttons">
+          <button class="btn btn-lime btn-lg" onclick="openModal('donasi')">Support This Program →</button>
+          <button class="btn btn-outline-light" onclick="openModal('laporan')">Download 2024 Annual Report</button>
+        </div>
+      </div>
+
+      <!-- Footer Columns -->
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>Jaga Laut Nusantara</strong>
+          <p>A Marine and Coastal Conservation Community connecting local communities, volunteers, and students for a sustainable Indonesian ocean.</p>
+          <div class="contact-details">
+            <p>📍 Jl. Pantai Segara No. 12, Sanur, Denpasar, Bali 80228</p>
+            <p>📱 WhatsApp: <a href="https://wa.me/6281234567890" target="_blank">0812-3456-7890</a></p>
+            <p>✉️ Email: <a href="mailto:halo@jagalautnusantara.org">halo@jagalautnusantara.org</a></p>
+            <p>🕐 Monday–Friday, 09.00–17.00 WITA (Field activities on weekends)</p>
+          </div>
+        </div>
+
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#tentang">About Us</a></li>
+            <li><a href="#program">Programs</a></li>
+            <li><a href="#testimoni">Impact</a></li>
+            <li><a href="#cara-gabung">Volunteer</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Participation</h4>
+          <ul>
+            <li><a href="#donasi" onclick="openModal('donasi'); return false;">Transparent Donation</a></li>
+            <li><a href="#laporan" onclick="openModal('laporan'); return false;">2024 Annual Report</a></li>
+            <li><a href="#panduan" onclick="openModal('panduan'); return false;">Contribution Guide</a></li>
+            <li><a href="#cara-gabung">Our Ocean Webinar</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Follow Us</h4>
+          <p class="ig-handle">📸 @jagalautnusantara</p>
+          <p class="privacy-note"><a href="#privasi" onclick="openModal('privasi'); return false;">Privacy Policy</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Jaga Laut Nusantara. All rights reserved. Built together with Indonesia's coastal communities.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE MODAL (2-MINUTE REGISTRATION / DONATION / DOWNLOAD FORM) -->
+  <div class="modal-backdrop" id="actionModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
